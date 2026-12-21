@@ -29,8 +29,8 @@ Pi loads the extension from `./index.ts`. When pi starts, it loads the user prom
 ## Development
 
 ```bash
-npm install
-npm run check
+pnpm install
+pnpm run check
 ```
 
 ## Releases
